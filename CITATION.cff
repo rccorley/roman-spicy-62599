@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below. It is a candidate report and is not peer reviewed. The licence identifiers apply to the author's software and writing. Third-party data and image components have separate terms in CREDITS.md."
+title: "roman-spicy-62599: A Curved Red Filament near a Fading Young-Star Candidate in Roman First-Light Imaging"
+type: software
+authors:
+  - family-names: Corley
+    given-names: Ryan
+# Draft date. Set this to the actual public release or tag date when the repository is published.
+date-released: 2026-12-09
+version: "0.1.0"
+license:
+  - MIT
+  - CC-BY-4.0
+abstract: >-
+  Analysis, draft research note and reproducible pipeline for a curved near-infrared ridge, traced for
+  4.56 arcsec near the young-star candidate SPICY 62599 in public Roman Space Telescope first-light imaging
+  of the Galactic centre (program 1054). Its nearest traced point is 1.96 arcsec from the star; the images
+  do not establish whether the ridge reaches the star or is illuminated by it. Scattered starlight is one
+  plausible reading; a shocked molecular-hydrogen jet is not excluded. In two image apertures the star was
+  1.27 and 1.57 mag fainter at 2.1 microns in 2026 October than its 2010-2018 VVV mean. Not peer reviewed.
+keywords:
+  - Roman Space Telescope
+  - young stellar objects
+  - reflection nebulae
+  - protostellar outflows
+  - Galactic centre
+  - reproducibility

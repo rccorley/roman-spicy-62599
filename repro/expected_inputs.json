@@ -1,0 +1,78 @@
+{
+ "data/derived/darkcloud_cutouts.npz": {
+  "sha256": "55ffaa759a4770a7be6788413fb59a3b52ed439f54a48e72d25bf8dfc09eb398",
+  "size": 9004130
+ },
+ "data/derived/darkcloud_filament_colours.json": {
+  "sha256": "e621570fdffe8b0a5182aca90ff23e17f517eac1b5400ee860431c6b95701c56",
+  "size": 2421
+ },
+ "data/raw/archive/gaia_6arcmin.csv": {
+  "sha256": "73d299175f348391c90738d38f595942e3f05b3b424f012114e5a01e40042ff9",
+  "size": 345889
+ },
+ "data/raw/archive/irsa_allwise_p3as_psd.csv": {
+  "sha256": "5c9f1b5da1fd8f811c43fdf9dd073ac116342a9f010929733e9cd1246a68fc8a",
+  "size": 3808
+ },
+ "data/raw/archive/irsa_fp_psc.csv": {
+  "sha256": "cae9e7991b69d49b0386de2055991f29f6f40ed379ea26930124425d9e8872e0",
+  "size": 830
+ },
+ "data/raw/archive/irsa_glimpse2_v2arc.csv": {
+  "sha256": "33f19f55ebd6b7f9914837c0b4512eeb554f5c3d5ac6d663a8e67b694fcd9280",
+  "size": 1100
+ },
+ "data/raw/archive/irsa_higal360clump.csv": {
+  "sha256": "27a0d9379a58a8bbdfd94cce4d42d89d8dd962c184803e814df6208ef87d4622",
+  "size": 1269
+ },
+ "data/raw/archive/irsa_msxc6.csv": {
+  "sha256": "327cf9424ed283b158e6d0f3b36517f61d39f1040aa7bcdbb3a82bfd1d1f21a0",
+  "size": 719
+ },
+ "data/raw/lit/spicy_darkcloud.csv": {
+  "sha256": "ab52fdd754050d74397e1f4efa57e540dde47b00ad6c882cb48b1173e27d4187",
+  "size": 2213
+ },
+ "data/raw/lit/virac2_darkcloud_lc.csv": {
+  "sha256": "6041349a79bf0e540ec60c8361697fdfdc04434daaad65698e1aeb53c03637c7",
+  "size": 57782
+ },
+ "data/raw/lit/virac2_darkcloud_sources.csv": {
+  "sha256": "70e6822bd09c76902d6cefec59dff0dbea4a6a382bff5e3f207dcec29bd0319e",
+  "size": 376051
+ },
+ "data/raw/mast/r01054_p_v03003001001018_267m27x35y50_f062_coadd.asdf": {
+  "sha256": "f19dfa7c98d8e77159102ab95b571414add7ba81dd8b83d2ab2737dd96a61d44",
+  "size": 490541916
+ },
+ "data/raw/mast/r01054_p_v03008001001017_267m27x35y50_f184_coadd.asdf": {
+  "sha256": "ac51acd624170bd84991150b1f1206ddc813c9f3f2554db33e1e35591efda5bc",
+  "size": 415930270
+ },
+ "data/raw/mast/r01054_p_v03008001001018_267m27x35y50_f184_coadd.asdf": {
+  "sha256": "c99ba6364c86ea7b47c1fe90d20ad85028490425bcd45532ce448373be7542ad",
+  "size": 490691351
+ },
+ "data/raw/mast/r01054_p_v03009001001017_267m27x35y50_f213_coadd.asdf": {
+  "sha256": "0ef5250ad2d3de7bf7ad852303419dcb6f0242879d05d91a5794779296abfd66",
+  "size": 415922920
+ },
+ "data/raw/mast/r01054_p_v03009001001018_267m27x35y50_f213_coadd.asdf": {
+  "sha256": "2faf419af506e26925c03a01a6380ffa2897c871b3aa1e19efeaaf5620a632f5",
+  "size": 490783637
+ },
+ "data/raw/mast/r01054_p_v04005001001018_267m27x35y50_f106_coadd.asdf": {
+  "sha256": "c377cf1f7486f8b4ff9446bf0052618ea404f50d517960ac8d219e0eea32d9fa",
+  "size": 502881576
+ },
+ "data/raw/mast/r01054_p_v04006001001018_267m27x35y50_f129_coadd.asdf": {
+  "sha256": "908c81a0f3bba5997cbfc20077d34b14f182c522d73e363c0017b9ae15be33a3",
+  "size": 502770013
+ },
+ "data/raw/mast/r01054_p_v04007001001018_267m27x35y50_f158_coadd.asdf": {
+  "sha256": "64a12030fa85360e3f9798db714b2666cfdedd08232afb7fab79713712422ac6",
+  "size": 502608184
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "arithmetic": {
+  "au_per_arcsec": 1500.0,
+  "crossing_time_yr_10arcsec_100kms": 711.0705695,
+  "fan_3arcsec_au": 4500.0,
+  "first_version_screen_A213_from_2p4_to_8p1": 1.513712418,
+  "first_version_screen_predicted_f158_f129": 13.99456011,
+  "h_minus_ks": 1.356498,
+  "length_10arcsec_au": 15000.0,
+  "length_10arcsec_pc": 0.07272205225,
+  "mira_AK": 1.555624872,
+  "mira_assumptions": "M_K = -7, (H-Ks)_0 = 0.20, A ~ lambda^-2.1",
+  "mira_distance_kpc": 60.16637213,
+  "pm_mas_per_yr_100kms": 14.06330315,
+  "poisson_p_le4_given_10": 0.02925268808,
+  "travel_200d_au": 11.55096655,
+  "travel_200d_mas": 7.700644365
+ },
+ "higal": {
+  "designation": "HIGALBM0.3354+0.0990",
+  "dist_kpc": 10.09,
+  "evol_flag": 2,
+  "l_bol": 9770.4,
+  "l_bol_at_adopted_distance": 215.9297738,
+  "mass": 2749.9,
+  "mass_at_adopted_distance": 60.77389717,
+  "t_bol_K": 37.22,
+  "temp_K": 17.6,
+  "vlsr": 4.8
+ },
+ "roman_exposures": {
+  "f062": {
+   "date": "2026-10-07",
+   "exposure_time_s": 101.9376837,
+   "max_exposure_time_s": 120.1739044,
+   "n_members": 5,
+   "software": "RomanCAL 1.0.2"
+  },
+  "f106": {
+   "date": "2026-10-12",
+   "exposure_time_s": 147.2137884,
+   "max_exposure_time_s": 180.2608643,
+   "n_members": 9,
+   "software": "RomanCAL 1.0.2"
+  },
+  "f129": {
+   "date": "2026-10-12",
+   "exposure_time_s": 147.0845495,
+   "max_exposure_time_s": 180.2608643,
+   "n_members": 9,
+   "software": "RomanCAL 1.0.2"
+  },
+  "f158": {
+   "date": "2026-10-12",
+   "exposure_time_s": 146.9439713,
+   "max_exposure_time_s": 180.2608643,
+   "n_members": 9,
+   "software": "RomanCAL 1.0.2"
+  },
+  "f184": {
+   "date": "2026-10-07",
+   "exposure_time_s": 102.0050371,
+   "max_exposure_time_s": 120.1739044,
+   "n_members": 5,
+   "software": "RomanCAL 1.0.2"
+  },
+  "f184_short": {
+   "date": "2026-10-07",
+   "exposure_time_s": 60.08694077,
+   "max_exposure_time_s": 60.08695984,
+   "n_members": 2,
+   "software": "RomanCAL 1.0.2"
+  },
+  "f213": {
+   "date": "2026-10-08",
+   "exposure_time_s": 102.0191013,
+   "max_exposure_time_s": 120.1739044,
+   "n_members": 5,
+   "software": "RomanCAL 1.0.2"
+  },
+  "f213_short": {
+   "date": "2026-10-08",
+   "exposure_time_s": 60.08694077,
+   "max_exposure_time_s": 60.08695984,
+   "n_members": 2,
+   "software": "RomanCAL 1.0.2"
+  }
+ },
+ "sed_rise_3p6_to_70": 2600.391134,
+ "spicy": {
+  "62589": {
+   "alpha": 0.588,
+   "cls": "ClassI"
+  },
+  "62599": {
+   "alpha": 2.181,
+   "cls": "ClassI"
+  },
+  "n_within_query": 5
+ },
+ "table3": [
+  {
+   "flux_Jy": 0.0003594366162,
+   "mag": 16.617165,
+   "survey": "VVV (VIRAC2 mean)",
+   "wl_um": 1.25
+  },
+  {
+   "flux_Jy": 0.002774394622,
+   "mag": 13.452394,
+   "survey": "VVV (VIRAC2 mean)",
+   "wl_um": 2.15
+  },
+  {
+   "flux_Jy": 0.006136,
+   "offset_arcsec": 0.0,
+   "survey": "GLIMPSE II",
+   "wl_um": 3.6
+  },
+  {
+   "flux_Jy": 0.01483,
+   "survey": "GLIMPSE II",
+   "wl_um": 4.5
+  },
+  {
+   "flux_Jy": 0.01344,
+   "survey": "GLIMPSE II",
+   "wl_um": 5.8
+  },
+  {
+   "flux_Jy": 0.156423829,
+   "mag": 5.766,
+   "offset_arcsec": 0.4950610819,
+   "survey": "AllWISE",
+   "wl_um": 12
+  },
+  {
+   "flux_Jy": 2.7069,
+   "offset_arcsec": 1.226554108,
+   "survey": "MSX",
+   "wl_um": 21
+  },
+  {
+   "also_in_higal_table_Jy": 2.405,
+   "flux_Jy": 2.161534127,
+   "mag": 1.469,
+   "survey": "AllWISE",
+   "wl_um": 22
+  },
+  {
+   "flux_Jy": 2.973,
+   "survey": "MIPSGAL (via Hi-GAL clump table)",
+   "wl_um": 24
+  },
+  {
+   "flux_Jy": 15.956,
+   "survey": "Hi-GAL",
+   "wl_um": 70
+  },
+  {
+   "flux_Jy": 88.695,
+   "survey": "Hi-GAL",
+   "wl_um": 160
+  },
+  {
+   "flux_Jy": 88.655,
+   "survey": "Hi-GAL",
+   "wl_um": 250
+  }
+ ],
+ "twomass": {
+  "designation": "17460168-2835539",
+  "h": 15.718,
+  "j": 17.437,
+  "k": 13.714,
+  "offset_arcsec": 0.3394933057
+ },
+ "virac2_parallax": {
+  "A": {
+   "err": 1.362364174,
+   "inverse_pc": 278.2263952,
+   "parallax": 3.594195293
+  },
+  "spicy62589": {
+   "err": 2.505230438,
+   "inverse_pc": 186.1223977,
+   "parallax": 5.372808497
+  }
+ }
+}

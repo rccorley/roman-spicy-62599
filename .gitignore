@@ -1,0 +1,22 @@
+# Large, re-downloadable raw Roman coadds (3.8 GB). Fetch with: python -I repro/01_fetch.py --download
+data/raw/mast/
+*.part
+
+# State file of tools/check_new_data.py
+data/derived/new_data_seen.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor
+.DS_Store
+
+# Kept on purpose (do NOT ignore): repro/out/cutouts.npz, cutouts_wide.npz, f158_cells.npz (62 MB in total).
+# With them a clone runs steps 3-8 without the raw coadds. Move them to Git LFS if the repository should stay small.
+
+# Fading comparison (fading/): large intermediate table, rebuilt by fading/03_build.py
+fading/out/stars.parquet
+# Fading comparison: large VIRAC2 batches re-downloaded by fading/02_fetch_virac.py
+data/raw/fading_virac2_batch*.csv

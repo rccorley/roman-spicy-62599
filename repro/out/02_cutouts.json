@@ -1,0 +1,201 @@
+{
+ "cells": {
+  "cell_px": 50,
+  "n": 100,
+  "tile_shape": [
+   5000,
+   5000
+  ]
+ },
+ "max_abs_diff_vs_darkcloud_cutouts_npz": {
+  "f062": 0.0,
+  "f106": 0.0,
+  "f129": 0.0,
+  "f158": 0.0,
+  "f184": 0.0,
+  "f213": 0.0
+ },
+ "origin": [
+  304,
+  1304
+ ],
+ "products": {
+  "f062": {
+   "exposure_time": 101.9376837,
+   "file": "r01054_p_v03003001001018_267m27x35y50_f062_coadd.asdf",
+   "filter": "f062",
+   "max_exposure_time": 120.1739044,
+   "median": 0.5753999352,
+   "members": [
+    "r0105403003001001018_0001_wfi11_f062_cal.asdf",
+    "r0105403003001001018_0001_wfi14_f062_cal.asdf",
+    "r0105403003001001018_0001_wfi15_f062_cal.asdf",
+    "r0105403003001001018_0002_wfi12_f062_cal.asdf",
+    "r0105403003001001018_0002_wfi15_f062_cal.asdf"
+   ],
+   "n_nan": 0,
+   "n_zero_weight": 0,
+   "skymatch": "COMPLETE",
+   "software": "RomanCAL 1.0.2",
+   "time_first": "2026-10-07T21:03:02.935",
+   "time_last": "2026-10-07T21:05:44.558"
+  },
+  "f106": {
+   "exposure_time": 147.2137884,
+   "file": "r01054_p_v04005001001018_267m27x35y50_f106_coadd.asdf",
+   "filter": "f106",
+   "max_exposure_time": 180.2608643,
+   "median": 1.037283182,
+   "members": [
+    "r0105404005001001018_0001_wfi14_f106_cal.asdf",
+    "r0105404005001001018_0001_wfi15_f106_cal.asdf",
+    "r0105404005001001018_0002_wfi11_f106_cal.asdf",
+    "r0105404005001001018_0002_wfi12_f106_cal.asdf",
+    "r0105404005001001018_0002_wfi14_f106_cal.asdf",
+    "r0105404005001001018_0002_wfi15_f106_cal.asdf",
+    "r0105404005001001018_0003_wfi11_f106_cal.asdf",
+    "r0105404005001001018_0003_wfi12_f106_cal.asdf",
+    "r0105404005001001018_0003_wfi15_f106_cal.asdf"
+   ],
+   "n_nan": 0,
+   "n_zero_weight": 0,
+   "skymatch": "COMPLETE",
+   "software": "RomanCAL 1.0.2",
+   "time_first": "2026-10-12T02:00:10.879",
+   "time_last": "2026-10-12T02:04:36.341"
+  },
+  "f129": {
+   "exposure_time": 147.0845495,
+   "file": "r01054_p_v04006001001018_267m27x35y50_f129_coadd.asdf",
+   "filter": "f129",
+   "max_exposure_time": 180.2608643,
+   "median": 1.276286364,
+   "members": [
+    "r0105404006001001018_0001_wfi14_f129_cal.asdf",
+    "r0105404006001001018_0001_wfi15_f129_cal.asdf",
+    "r0105404006001001018_0002_wfi11_f129_cal.asdf",
+    "r0105404006001001018_0002_wfi12_f129_cal.asdf",
+    "r0105404006001001018_0002_wfi14_f129_cal.asdf",
+    "r0105404006001001018_0002_wfi15_f129_cal.asdf",
+    "r0105404006001001018_0003_wfi11_f129_cal.asdf",
+    "r0105404006001001018_0003_wfi12_f129_cal.asdf",
+    "r0105404006001001018_0003_wfi15_f129_cal.asdf"
+   ],
+   "n_nan": 0,
+   "n_zero_weight": 0,
+   "skymatch": "COMPLETE",
+   "software": "RomanCAL 1.0.2",
+   "time_first": "2026-10-12T04:53:12.832",
+   "time_last": "2026-10-12T04:57:38.293"
+  },
+  "f158": {
+   "exposure_time": 146.9439713,
+   "file": "r01054_p_v04007001001018_267m27x35y50_f158_coadd.asdf",
+   "filter": "f158",
+   "max_exposure_time": 180.2608643,
+   "median": 1.879455805,
+   "members": [
+    "r0105404007001001018_0001_wfi14_f158_cal.asdf",
+    "r0105404007001001018_0001_wfi15_f158_cal.asdf",
+    "r0105404007001001018_0002_wfi11_f158_cal.asdf",
+    "r0105404007001001018_0002_wfi12_f158_cal.asdf",
+    "r0105404007001001018_0002_wfi14_f158_cal.asdf",
+    "r0105404007001001018_0002_wfi15_f158_cal.asdf",
+    "r0105404007001001018_0003_wfi11_f158_cal.asdf",
+    "r0105404007001001018_0003_wfi12_f158_cal.asdf",
+    "r0105404007001001018_0003_wfi15_f158_cal.asdf"
+   ],
+   "n_nan": 0,
+   "n_zero_weight": 0,
+   "skymatch": "COMPLETE",
+   "software": "RomanCAL 1.0.2",
+   "time_first": "2026-10-12T07:21:52.923",
+   "time_last": "2026-10-12T07:26:12.140"
+  },
+  "f184": {
+   "exposure_time": 102.0050371,
+   "file": "r01054_p_v03008001001018_267m27x35y50_f184_coadd.asdf",
+   "filter": "f184",
+   "max_exposure_time": 120.1739044,
+   "median": 3.070558548,
+   "members": [
+    "r0105403008001001018_0001_wfi11_f184_cal.asdf",
+    "r0105403008001001018_0001_wfi14_f184_cal.asdf",
+    "r0105403008001001018_0001_wfi15_f184_cal.asdf",
+    "r0105403008001001018_0002_wfi12_f184_cal.asdf",
+    "r0105403008001001018_0002_wfi15_f184_cal.asdf"
+   ],
+   "n_nan": 0,
+   "n_zero_weight": 0,
+   "skymatch": "COMPLETE",
+   "software": "RomanCAL 1.0.2",
+   "time_first": "2026-10-07T23:32:28.117",
+   "time_last": "2026-10-07T23:35:12.706"
+  },
+  "f184_short": {
+   "exposure_time": 60.08694077,
+   "file": "r01054_p_v03008001001017_267m27x35y50_f184_coadd.asdf",
+   "filter": "f184",
+   "max_exposure_time": 60.08695984,
+   "median": 3.330672026,
+   "members": [
+    "r0105403008001001017_0003_wfi10_f184_cal.asdf",
+    "r0105403008001001017_0003_wfi11_f184_cal.asdf"
+   ],
+   "n_nan": 1,
+   "n_zero_weight": 1,
+   "skymatch": "SKIPPED",
+   "software": "RomanCAL 1.0.2",
+   "time_first": "2026-10-07T23:30:43.109",
+   "time_last": "2026-10-07T23:31:46.359"
+  },
+  "f213": {
+   "exposure_time": 102.0191013,
+   "file": "r01054_p_v03009001001018_267m27x35y50_f213_coadd.asdf",
+   "filter": "f213",
+   "max_exposure_time": 120.1739044,
+   "median": 5.782929897,
+   "members": [
+    "r0105403009001001018_0001_wfi11_f213_cal.asdf",
+    "r0105403009001001018_0001_wfi14_f213_cal.asdf",
+    "r0105403009001001018_0001_wfi15_f213_cal.asdf",
+    "r0105403009001001018_0002_wfi12_f213_cal.asdf",
+    "r0105403009001001018_0002_wfi15_f213_cal.asdf"
+   ],
+   "n_nan": 1,
+   "n_zero_weight": 1,
+   "skymatch": "COMPLETE",
+   "software": "RomanCAL 1.0.2",
+   "time_first": "2026-10-08T02:01:20.436",
+   "time_last": "2026-10-08T02:04:02.137"
+  },
+  "f213_short": {
+   "exposure_time": 60.08694077,
+   "file": "r01054_p_v03009001001017_267m27x35y50_f213_coadd.asdf",
+   "filter": "f213",
+   "max_exposure_time": 60.08695984,
+   "median": 6.713117123,
+   "members": [
+    "r0105403009001001017_0003_wfi10_f213_cal.asdf",
+    "r0105403009001001017_0003_wfi11_f213_cal.asdf"
+   ],
+   "n_nan": 5,
+   "n_zero_weight": 5,
+   "skymatch": "SKIPPED",
+   "software": "RomanCAL 1.0.2",
+   "time_first": "2026-10-08T01:59:38.472",
+   "time_last": "2026-10-08T02:00:41.722"
+  }
+ },
+ "wcs": {
+  "cdelt": 1.527777778e-05,
+  "crpix_tile": [
+   2500.5,
+   74500.5
+  ],
+  "crval": [
+   266.5384615,
+   -27.48642625
+  ]
+ }
+}

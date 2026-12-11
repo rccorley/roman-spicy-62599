@@ -1,0 +1,2023 @@
+{
+ "counts_vs_earlier_drafts": {
+  "NO": 39,
+  "n/a": 13,
+  "partly": 1,
+  "within uncertainty": 15,
+  "yes": 83
+ },
+ "current_note_check": {
+  "n": 55,
+  "n_found": 55,
+  "rows": [
+   {
+    "found": true,
+    "pipeline_as_printed": "266.50697, \u221228.59833",
+    "quantity": "Star A position (deg)",
+    "section": "3.1"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "266.50726, \u221228.59801",
+    "quantity": "Star B position (deg)",
+    "section": "3.1"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "0.29\u2033 from the SPICY",
+    "quantity": "Star A offset from the SPICY position (arcsec)",
+    "section": "3.1"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "1.49\u2033 apart",
+    "quantity": "Separation of stars A and B (arcsec)",
+    "section": "3.1"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "spans 4.56\u2033",
+    "quantity": "Traced filament length (arcsec)",
+    "section": "3.1"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "traced for 4.56\u2033 near",
+    "quantity": "Traced filament length, abstract (arcsec)",
+    "section": "abstract"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "gives 4.56\u20134.63\u2033",
+    "quantity": "Traced length over stopping thresholds 2 to 5 (arcsec)",
+    "section": "3.1"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "eight rows (0.44\u2033)",
+    "quantity": "Stopping scale of the trace, rows and arcsec (not an error)",
+    "section": "3.1"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "1.96\u2033 from the star",
+    "quantity": "Nearest traced point to star A (arcsec)",
+    "section": "3.1"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "5.11\u2033",
+    "quantity": "Straight-line distance from star A to the southern end of the trace (arcsec)",
+    "section": "3.1"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "\u22120.003 \u00b1 0.017",
+    "quantity": "F062 median excess and its error (MJy/sr)",
+    "section": "3.2"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "0.018 \u00b1 0.020",
+    "quantity": "F106 median excess and its error (MJy/sr)",
+    "section": "3.2"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "0.051 \u00b1 0.021",
+    "quantity": "F129 median excess and its error (MJy/sr)",
+    "section": "3.2"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "0.215 \u00b1 0.023",
+    "quantity": "F158 median excess and its error (MJy/sr)",
+    "section": "3.2"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "0.874 \u00b1 0.046",
+    "quantity": "F184 median excess and its error (MJy/sr)",
+    "section": "3.2"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "1.849 \u00b1 0.063",
+    "quantity": "F213 median excess and its error (MJy/sr)",
+    "section": "3.2"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "4.25 (2.52 to 6.12",
+    "quantity": "Filament F158/F129 with 68% interval",
+    "section": "3.3"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "| 2.83 | 3.40 |",
+    "quantity": "Star A and star B F158/F129",
+    "section": "3.3"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "4.06 (3.46 to 4.73",
+    "quantity": "Filament F184/F158 with 68% interval",
+    "section": "3.3"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "| 2.68 | 1.65 |",
+    "quantity": "Star A and star B F184/F158",
+    "section": "3.3"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "8.59 (7.04 to 10.30",
+    "quantity": "Filament F213/F158 with 68% interval",
+    "section": "3.3"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "| 5.54 | 2.28 |",
+    "quantity": "Star A and star B F213/F158",
+    "section": "3.3"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "0.62 \u00b1 0.07 mag",
+    "quantity": "Extinction screen against star A, adopted errors (mag)",
+    "section": "abstract, 3.4"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "33.4 for 31",
+    "quantity": "Its chi-square, adopted errors",
+    "section": "abstract, 3.4"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "156.5 for 31",
+    "quantity": "Its chi-square, empirical errors",
+    "section": "abstract, 3.4"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "F184 +2.7",
+    "quantity": "F184 residual, adopted errors (sigma)",
+    "section": "3.4"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "F184 +5.3",
+    "quantity": "F184 residual, empirical errors (sigma)",
+    "section": "3.4"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "0.64 mag",
+    "quantity": "Extinction screen with empirical errors (mag)",
+    "section": "3.4"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "1.74 mag",
+    "quantity": "Screen against star B (mag)",
+    "section": "3.4"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "1.6 to 2.5 times the empirical scatter",
+    "quantity": "Adopted over empirical box error, range over individual boxes",
+    "section": "2"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "(1.7 to 2.4 for the band medians)",
+    "quantity": "Same, range of the band medians",
+    "section": "2"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "by 14%, 29% and 24%",
+    "quantity": "Wide-aperture net flux removed by masking star B, F213 / F158 / F129 (%)",
+    "section": "3.6"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "| 1.57 \u00b1 0.11 | 1.27 | 1.10 | 106 |",
+    "quantity": "Fading, F213 against Ks: 0.55 arcsec | 1.65 arcsec with star B masked | 1.65 arcsec with star B | comparison stars",
+    "section": "3.6"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "| 2.45 \u00b1 0.15 | 2.11 | 1.74 | 57 |",
+    "quantity": "Fading, F158 against H: 0.55 arcsec | 1.65 arcsec with star B masked | 1.65 arcsec with star B | comparison stars",
+    "section": "3.6"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "| 3.13 \u00b1 0.41 | 2.76 | 2.45 | 16 |",
+    "quantity": "Fading, F129 against J: 0.55 arcsec | 1.65 arcsec with star B masked | 1.65 arcsec with star B | comparison stars",
+    "section": "3.6"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "\u22120.02 \u00b1 0.11",
+    "quantity": "Star B against the field at 2.1 um (mag)",
+    "section": "3.6"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "| 2.086 \u00b1 0.094 | 1.849 \u00b1 0.063 |",
+    "quantity": "F213 60 s visit and deep stack (MJy/sr)",
+    "section": "3.5"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "| 0.835 \u00b1 0.068 | 0.874 \u00b1 0.046 |",
+    "quantity": "F184 60 s visit and deep stack (MJy/sr)",
+    "section": "3.5"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "105 s and 102 s",
+    "quantity": "Start of 60 s visit before the deep stack, F184 and F213 (s)",
+    "section": "3.5"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "321 Ks measurements on 94 nights over 8.05 years",
+    "quantity": "VVV Ks measurements, nights, span",
+    "section": "4.4"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "peaks at 202 and 449 days",
+    "quantity": "Periodogram peaks, nightly medians (d)",
+    "section": "4.4"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "about 14 and 68 days",
+    "quantity": "Their baseline resolution scales (d; not errors)",
+    "section": "4.4"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "0/2,000 nightly permutations and 377/2,000 season resamplings",
+    "quantity": "Trials reaching the observed power: nightly permutations, season resamplings",
+    "section": "4.4"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "1.08 arcmin",
+    "quantity": "Silhouette area (arcmin2)",
+    "section": "4.5"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "20.95 per arcmin",
+    "quantity": "Off-cloud Gaia density (per arcmin2)",
+    "section": "4.5"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "87%",
+    "quantity": "Gaia deficit on the cloud (%)",
+    "section": "4.5"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "9.1 ",
+    "quantity": "Good-parallax stars expected on the silhouette",
+    "section": "4.5"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "count-matching distance is 1.36 kpc",
+    "quantity": "Count-matching distance (kpc)",
+    "section": "4.5"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "1.00\u20132.12 kpc interval",
+    "quantity": "Its counting interval (kpc)",
+    "section": "4.5"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "signal-to-noise ratios of 6.1 and 8.3",
+    "quantity": "Parallax signal-to-noise of the three on-cloud stars (two best, then the third)",
+    "section": "4.5"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "the third has 2.4 (",
+    "quantity": "Same, third star",
+    "section": "4.5"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "64 of the 157",
+    "quantity": "Off-cloud reference stars with parallax/error below 3",
+    "section": "4.5"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "5.4 expected",
+    "quantity": "Stricter repeat (parallax/error >= 3): expected, distance",
+    "section": "4.5"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "1.2 kpc (0.9 to 2.0)",
+    "quantity": "Stricter repeat: count-matching distance (kpc)",
+    "section": "4.5"
+   },
+   {
+    "found": true,
+    "pipeline_as_printed": "0.89 \u00b1 0.10",
+    "quantity": "Roman/VVV flux ratio of field stars, F213/Ks",
+    "section": "7"
+   }
+  ]
+ },
+ "rows_vs_earlier_drafts": [
+  {
+   "match": "within uncertainty",
+   "note": "",
+   "paper": "266.50696",
+   "pipeline": 266.5069673,
+   "pipeline_text": "266.50697",
+   "quantity": "Star A right ascension (deg)",
+   "section": "Abstract / R1",
+   "status": "current",
+   "uncertainty": 1.5277777777777777e-05
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "-28.59833",
+   "pipeline": -28.5983329,
+   "pipeline_text": "-28.59833",
+   "quantity": "Star A declination (deg)",
+   "section": "Abstract / R1",
+   "status": "current",
+   "uncertainty": 1.5277777777777777e-05
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "266.50726",
+   "pipeline": 266.5072623,
+   "pipeline_text": "266.50726",
+   "quantity": "Star B right ascension (deg)",
+   "section": "Abstract / R1",
+   "status": "current",
+   "uncertainty": 1.5277777777777777e-05
+  },
+  {
+   "match": "within uncertainty",
+   "note": "",
+   "paper": "-28.59800",
+   "pipeline": -28.59800857,
+   "pipeline_text": "-28.59801",
+   "quantity": "Star B declination (deg)",
+   "section": "Abstract / R1",
+   "status": "current",
+   "uncertainty": 1.5277777777777777e-05
+  },
+  {
+   "match": "NO",
+   "note": "recheck used a flat-sky pixel-to-sky shortcut; pipeline uses the tile's TAN projection",
+   "paper": "0.27",
+   "pipeline": 0.2947059223,
+   "pipeline_text": "0.295",
+   "quantity": "Star A offset from SPICY 62599 position (arcsec)",
+   "section": "Abstract / R1",
+   "status": "current",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "13497304013962",
+   "pipeline": "13497304013962",
+   "pipeline_text": "13497304013962",
+   "quantity": "Star A VIRAC2 source id",
+   "section": "Abstract / R1",
+   "status": "current",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "13.45",
+   "pipeline": 13.452394,
+   "pipeline_text": "13.452",
+   "quantity": "Star A VIRAC2 mean Ks (mag)",
+   "section": "Abstract / R1",
+   "status": "current",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "16.40",
+   "pipeline": 16.401186,
+   "pipeline_text": "16.401",
+   "quantity": "Star B VIRAC2 mean Ks (mag)",
+   "section": "Abstract / R1",
+   "status": "current",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "1.5",
+   "pipeline": 1.494708863,
+   "pipeline_text": "1.49",
+   "quantity": "Separation of stars A and B (arcsec)",
+   "section": "Abstract / R1",
+   "status": "current",
+   "uncertainty": null
+  },
+  {
+   "match": "NO",
+   "note": "traced ridge 4.56 arcsec (83 px), 4.56-4.63 for 5-2 sigma end thresholds; the stopping rule uses 8 rows (0.44 arcsec), which is a stopping scale and not a standard error; the nearest traced point is 1.96 arcsec from star A, and the images do not establish whether the ridge reaches the star. The earlier drafts said 'at least 6' / 'about 6'.",
+   "paper": "6",
+   "pipeline": 4.562475702,
+   "pipeline_text": "4.56",
+   "quantity": "Filament length traced on the F213 image (arcsec)",
+   "section": "Abstract / R6",
+   "status": "current",
+   "uncertainty": null
+  },
+  {
+   "match": "NO",
+   "note": "10 boxes on the traced ridge, 2 rejected (on the straight streak). The paper's nine were the first nine hand-placed points; two of those are off the ridge.",
+   "paper": "9",
+   "pipeline": 8,
+   "pipeline_text": "8",
+   "quantity": "Ridge boxes used",
+   "section": "R1",
+   "status": "current",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "68% bootstrap interval 2.52-6.12; other backgrounds ew20: 3.98; perp14: 3.98",
+   "paper": "3.5 to 5.8",
+   "pipeline": 4.253477468,
+   "pipeline_text": "4.25",
+   "quantity": "Filament F158/F129, ratio of medians (ew14)",
+   "section": "R1 table",
+   "status": "current",
+   "uncertainty": 1.801396906
+  },
+  {
+   "match": "NO",
+   "note": "only 1 box(es) have F129 above 2 sigma: not measurable",
+   "paper": "3.5 to 5.8",
+   "pipeline": null,
+   "pipeline_text": "n/a",
+   "quantity": "Filament F158/F129, median of per-box ratios (ew14)",
+   "section": "R1 table",
+   "status": "current",
+   "uncertainty": null
+  },
+  {
+   "match": "within uncertainty",
+   "note": "68% bootstrap interval 3.46-4.73; other backgrounds ew20: 4.36; perp14: 4.02",
+   "paper": "4.2 to 4.6",
+   "pipeline": 4.062556106,
+   "pipeline_text": "4.06",
+   "quantity": "Filament F184/F158, ratio of medians (ew14)",
+   "section": "R1 table",
+   "status": "current",
+   "uncertainty": 0.6324162944999998
+  },
+  {
+   "match": "within uncertainty",
+   "note": "68% interval 3.74-4.72; 8 boxes with denominator > 2 sigma",
+   "paper": "4.2 to 4.6",
+   "pipeline": 4.061539608,
+   "pipeline_text": "4.06",
+   "quantity": "Filament F184/F158, median of per-box ratios (ew14)",
+   "section": "R1 table",
+   "status": "current",
+   "uncertainty": 0.4933745570000001
+  },
+  {
+   "match": "NO",
+   "note": "68% bootstrap interval 7.04-10.30; other backgrounds ew20: 8.64; perp14: 8.44",
+   "paper": "10.6 to 13.2",
+   "pipeline": 8.589213085,
+   "pipeline_text": "8.59",
+   "quantity": "Filament F213/F158, ratio of medians (ew14)",
+   "section": "R1 table",
+   "status": "current",
+   "uncertainty": 1.6290036960000003
+  },
+  {
+   "match": "NO",
+   "note": "68% interval 7.90-10.14; 8 boxes with denominator > 2 sigma",
+   "paper": "10.6 to 13.2",
+   "pipeline": 8.839184646,
+   "pipeline_text": "8.84",
+   "quantity": "Filament F213/F158, median of per-box ratios (ew14)",
+   "section": "R1 table",
+   "status": "current",
+   "uncertainty": 1.1194831869999997
+  },
+  {
+   "match": "yes",
+   "note": "0.17/0.33/0.55 arcsec apertures give 2.69/2.83/2.82",
+   "paper": "2.8",
+   "pipeline": 2.829187562,
+   "pipeline_text": "2.83",
+   "quantity": "Star A F158/F129 (0.33 arcsec aperture)",
+   "section": "R1 table",
+   "status": "current",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "3.4",
+   "pipeline": 3.397324503,
+   "pipeline_text": "3.40",
+   "quantity": "Star B F158/F129 (0.33 arcsec aperture)",
+   "section": "R1 table",
+   "status": "current",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "0.17/0.33/0.55 arcsec apertures give 2.44/2.68/2.89",
+   "paper": "2.7",
+   "pipeline": 2.679710795,
+   "pipeline_text": "2.68",
+   "quantity": "Star A F184/F158 (0.33 arcsec aperture)",
+   "section": "R1 table",
+   "status": "current",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "1.65",
+   "pipeline": 1.648107541,
+   "pipeline_text": "1.648",
+   "quantity": "Star B F184/F158 (0.33 arcsec aperture)",
+   "section": "R1 table",
+   "status": "current",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "0.17/0.33/0.55 arcsec apertures give 5.14/5.54/6.09",
+   "paper": "5.5",
+   "pipeline": 5.543175631,
+   "pipeline_text": "5.54",
+   "quantity": "Star A F213/F158 (0.33 arcsec aperture)",
+   "section": "R1 table",
+   "status": "current",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "2.3",
+   "pipeline": 2.276018481,
+   "pipeline_text": "2.28",
+   "quantity": "Star B F213/F158 (0.33 arcsec aperture)",
+   "section": "R1 table",
+   "status": "current",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "0.05",
+   "pipeline": 0.05060014129,
+   "pipeline_text": "0.051",
+   "quantity": "Filament median F129 excess (MJy/sr)",
+   "section": "R1",
+   "status": "current",
+   "uncertainty": 0.02127773649
+  },
+  {
+   "match": "NO",
+   "note": "68% interval 0.55-0.69; chi2 33.4 for 31 dof (p=0.35); range over 3 backgrounds x 3 star apertures 0.48-0.68",
+   "paper": "1.1",
+   "pipeline": 0.6205354614,
+   "pipeline_text": "0.62",
+   "quantity": "Extra extinction at 2.13 um to redden star A to the filament, joint fit of F106-F213 (mag)",
+   "section": "R2",
+   "status": "current",
+   "uncertainty": 0.07088051875000001
+  },
+  {
+   "match": "n/a",
+   "note": "chi2 156.5 for 31 dof (p=1e-18); band pulls (sigma): f106 +2.3, f129 +1.4, f158 -1.7, f184 +5.3, f213 -3.1; chi2 over 3 backgrounds x 3 star apertures 101-190. The adopted box errors are about twice the empirical ones, so this is the stricter test, and the single screen fails it.",
+   "paper": "not in earlier drafts",
+   "pipeline": 0.6354980469,
+   "pipeline_text": "0.64",
+   "quantity": "Same joint fit with the empirical (star-free scatter) box errors only: extinction (mag)",
+   "section": "R2",
+   "status": "current",
+   "uncertainty": 0.06997456015000003
+  },
+  {
+   "match": "NO",
+   "note": "",
+   "paper": "1.1",
+   "pipeline": 0.5449828271,
+   "pipeline_text": "0.54",
+   "quantity": "Same, fitted to F213/F158 only as in the paper (mag)",
+   "section": "R2",
+   "status": "current",
+   "uncertainty": null
+  },
+  {
+   "match": "NO",
+   "note": "measured 4.06",
+   "paper": "4.5",
+   "pipeline": 3.466135416,
+   "pipeline_text": "3.47",
+   "quantity": "Screen-predicted F184/F158 (one-ratio fit)",
+   "section": "R2",
+   "status": "current",
+   "uncertainty": null
+  },
+  {
+   "match": "NO",
+   "note": "measured 4.25",
+   "paper": "7.6",
+   "pipeline": 4.659732731,
+   "pipeline_text": "4.66",
+   "quantity": "Screen-predicted F158/F129 (one-ratio fit)",
+   "section": "R2",
+   "status": "current",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "band pulls (sigma): f106 +1.0, f129 +0.6, f158 -0.7, f184 +2.7, f213 -1.2; F184 sits above the screen prediction",
+   "paper": "consistent ('uncertain')",
+   "pipeline": 0.5773132909,
+   "pipeline_text": "0.58",
+   "quantity": "Is F158/F129 consistent with the jointly fitted screen? (F129 pull, sigma)",
+   "section": "R2",
+   "status": "current",
+   "uncertainty": null
+  },
+  {
+   "match": "n/a",
+   "note": "chi2 36.2 for 31 dof (p=0.24); F129 pull +2.7 sigma. Star B is disfavoured in F129 but not excluded by chi2 alone.",
+   "paper": "not given",
+   "pipeline": 1.737804291,
+   "pipeline_text": "1.74",
+   "quantity": "Same joint fit against star B: extinction (mag) [paper: screen fails vs B]",
+   "section": "R2",
+   "status": "current",
+   "uncertainty": null
+  },
+  {
+   "match": "NO",
+   "note": "isolated stars only, wide 62 arcsec box; H/F158: 57, J/F129: 16. The paper's 59 were not tested for isolation and were F213/Ks only.",
+   "paper": "59",
+   "pipeline": 106,
+   "pipeline_text": "106",
+   "quantity": "Field stars used for the Roman-VVV offsets (Ks/F213)",
+   "section": "R4 / Abstract",
+   "status": "current",
+   "uncertainty": null
+  },
+  {
+   "match": "NO",
+   "note": "scatter of comparison stars 0.11 mag (n=106); allowing for the brightness trend of the offsets: 1.45; with H-Ks colour term: 1.63",
+   "paper": "1.3",
+   "pipeline": 1.565990544,
+   "pipeline_text": "1.57",
+   "quantity": "Star A fading, F213 vs Ks, 0.55 arcsec aperture (mag)",
+   "section": "R4 / Abstract",
+   "status": "current",
+   "uncertainty": 0.1145013256
+  },
+  {
+   "match": "NO",
+   "note": "kept for comparison only: this aperture contains star B, 1.49 arcsec from star A",
+   "paper": "0.9",
+   "pipeline": 1.102271741,
+   "pipeline_text": "1.10",
+   "quantity": "Star A fading, F213 vs Ks, all light within 1.65 arcsec INCLUDING star B, as in the earlier drafts (mag)",
+   "section": "R4 / Abstract",
+   "status": "current",
+   "uncertainty": 0.1146506491
+  },
+  {
+   "match": "n/a",
+   "note": "0.55 arcsec disc around each other VIRAC2 star inside the aperture left out; this is the value the current note quotes",
+   "paper": "not in earlier drafts",
+   "pipeline": 1.267584114,
+   "pipeline_text": "1.27",
+   "quantity": "Star A fading, F213 vs Ks, 1.65 arcsec aperture with star B masked (mag)",
+   "section": "R4 / Abstract",
+   "status": "current",
+   "uncertainty": 0.1146583846
+  },
+  {
+   "match": "NO",
+   "note": "scatter of comparison stars 0.15 mag (n=57); allowing for the brightness trend of the offsets: 2.30; with H-Ks colour term: 2.51",
+   "paper": "2.2",
+   "pipeline": 2.453387004,
+   "pipeline_text": "2.45",
+   "quantity": "Star A fading, F158 vs H, 0.55 arcsec aperture (mag)",
+   "section": "R4 / Abstract",
+   "status": "current",
+   "uncertainty": 0.1512263797
+  },
+  {
+   "match": "within uncertainty",
+   "note": "kept for comparison only: this aperture contains star B, 1.49 arcsec from star A",
+   "paper": "1.75",
+   "pipeline": 1.73858959,
+   "pipeline_text": "1.739",
+   "quantity": "Star A fading, F158 vs H, all light within 1.65 arcsec INCLUDING star B, as in the earlier drafts (mag)",
+   "section": "R4 / Abstract",
+   "status": "current",
+   "uncertainty": 0.1513363536
+  },
+  {
+   "match": "n/a",
+   "note": "0.55 arcsec disc around each other VIRAC2 star inside the aperture left out; this is the value the current note quotes",
+   "paper": "not in earlier drafts",
+   "pipeline": 2.10519281,
+   "pipeline_text": "2.11",
+   "quantity": "Star A fading, F158 vs H, 1.65 arcsec aperture with star B masked (mag)",
+   "section": "R4 / Abstract",
+   "status": "current",
+   "uncertainty": 0.1514344442
+  },
+  {
+   "match": "within uncertainty",
+   "note": "scatter of comparison stars 0.39 mag (n=16); allowing for the brightness trend of the offsets: 2.65; with H-Ks colour term: 2.91",
+   "paper": "3.0",
+   "pipeline": 3.134972209,
+   "pipeline_text": "3.13",
+   "quantity": "Star A fading, F129 vs J, 0.55 arcsec aperture (mag)",
+   "section": "R4 / Abstract",
+   "status": "current",
+   "uncertainty": 0.4132150523
+  },
+  {
+   "match": "yes",
+   "note": "kept for comparison only: this aperture contains star B, 1.49 arcsec from star A",
+   "paper": "2.5",
+   "pipeline": 2.451429052,
+   "pipeline_text": "2.45",
+   "quantity": "Star A fading, F129 vs J, all light within 1.65 arcsec INCLUDING star B, as in the earlier drafts (mag)",
+   "section": "R4 / Abstract",
+   "status": "current",
+   "uncertainty": 0.4133363804
+  },
+  {
+   "match": "n/a",
+   "note": "0.55 arcsec disc around each other VIRAC2 star inside the aperture left out; this is the value the current note quotes",
+   "paper": "not in earlier drafts",
+   "pipeline": 2.756282778,
+   "pipeline_text": "2.76",
+   "quantity": "Star A fading, F129 vs J, 1.65 arcsec aperture with star B masked (mag)",
+   "section": "R4 / Abstract",
+   "status": "current",
+   "uncertainty": 0.4134258048
+  },
+  {
+   "match": "yes",
+   "note": "signed value -0.02; paper: 'agrees to 0.1 mag'",
+   "paper": "0.1",
+   "pipeline": 0.0212215733,
+   "pipeline_text": "0.02",
+   "quantity": "Star B relative to field, F213 vs Ks (mag)",
+   "section": "R4 / Abstract",
+   "status": "current",
+   "uncertainty": 0.1136391596
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "13.05 to 13.85",
+   "pipeline": [
+    13.04552,
+    13.850701
+   ],
+   "pipeline_text": "13.05 to 13.85",
+   "quantity": "Star A VVV Ks range, faintest and brightest single measurement (mag)",
+   "section": "R4 / Abstract",
+   "status": "current",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "paper: 'No pixels are flagged'. Only NaN pixels are checked; Level 2 data-quality flags are not in the coadds.",
+   "paper": "0",
+   "pipeline": 0,
+   "pipeline_text": "0",
+   "quantity": "Non-finite pixels within 0.55 arcsec of star A, all six filters",
+   "section": "R4 / Abstract",
+   "status": "current",
+   "uncertainty": null
+  },
+  {
+   "match": "within uncertainty",
+   "note": "earlier value from the first re-check, whose file is not in this repository; current value: repro/out/03_photometry.json -> fading.ks_f213.flux_ratio_roman_over_vvv",
+   "paper": "0.85",
+   "pipeline": 0.8874515602,
+   "pipeline_text": "0.887",
+   "quantity": "Roman/VVV flux ratio of field stars, F213 vs Ks (median)",
+   "section": "README",
+   "status": "current",
+   "uncertainty": 0.09510203509999998
+  },
+  {
+   "match": "yes",
+   "note": "beat period of the two peaks 367 d",
+   "paper": "yes",
+   "pipeline": true,
+   "pipeline_text": "yes",
+   "quantity": "Periodogram peaks are one-year aliases of each other",
+   "section": "R6",
+   "status": "current",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "2.97",
+   "pipeline": 2.97497201,
+   "pipeline_text": "2.975",
+   "quantity": "Table 1 F184 excess rounds to (MJy/sr)",
+   "section": "R6",
+   "status": "current",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "mean exposure time in the header is 102-147 s",
+   "paper": "120 to 180",
+   "pipeline": [
+    120.1739044,
+    180.2608643
+   ],
+   "pipeline_text": "120 to 180",
+   "quantity": "Exposure per deep stack (s), deepest pixel",
+   "section": "2",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "F062/F184/F213 straddle midnight UT of Oct 7-8; F106/F129/F158 on Oct 12",
+   "paper": "two different days",
+   "pipeline": "2026-10-07, 2026-10-08, 2026-10-12",
+   "pipeline_text": "2026-10-07, 2026-10-08, 2026-10-12",
+   "quantity": "Days on which the six filters were taken",
+   "section": "2",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "NO",
+   "note": "different boxes and local background, so a different number is expected; see next rows",
+   "paper": "4.45",
+   "pipeline": 1.848626792,
+   "pipeline_text": "1.849",
+   "quantity": "F213 filament excess, deep stack, traced ridge boxes (MJy/sr)",
+   "section": "3.1",
+   "status": "first version, still printed",
+   "uncertainty": 0.06344416483
+  },
+  {
+   "match": "NO",
+   "note": "",
+   "paper": "4.41",
+   "pipeline": 2.085791826,
+   "pipeline_text": "2.086",
+   "quantity": "F213 filament excess, 60 s visit, traced ridge boxes (MJy/sr)",
+   "section": "3.1",
+   "status": "first version, still printed",
+   "uncertainty": 0.09355003682
+  },
+  {
+   "match": "NO",
+   "note": "per-box chi2 0.64; this is the actual test (does the feature repeat)",
+   "paper": "0.99",
+   "pipeline": 1.128292544,
+   "pipeline_text": "1.128",
+   "quantity": "F213 60 s visit / deep stack (ratio of medians)",
+   "section": "3.1",
+   "status": "first version, still printed",
+   "uncertainty": 0.06372062915834543
+  },
+  {
+   "match": "yes",
+   "note": "uncertainty column = tolerance of the recovered recipe; which six points the paper used was not recorded; points 3-8 is the run of six that comes closest (other runs: 0-5: 4.09, 1-6: 4.09, 3-8: 5.41, 4-9: 5.99)",
+   "paper": "4.45",
+   "pipeline": 4.449781418,
+   "pipeline_text": "4.450",
+   "quantity": "F213 deep, first-version recipe, ridge points 3-8 of ten (MJy/sr)",
+   "section": "3.1",
+   "status": "first version, still printed",
+   "uncertainty": 0.02
+  },
+  {
+   "match": "within uncertainty",
+   "note": "",
+   "paper": "4.41",
+   "pipeline": 4.418898582,
+   "pipeline_text": "4.419",
+   "quantity": "F213 60 s, first-version recipe, ridge points 3-8 of ten (MJy/sr)",
+   "section": "3.1",
+   "status": "first version, still printed",
+   "uncertainty": 0.02
+  },
+  {
+   "match": "NO",
+   "note": "different boxes and local background, so a different number is expected; see next rows",
+   "paper": "1.93",
+   "pipeline": 0.8743699789,
+   "pipeline_text": "0.874",
+   "quantity": "F184 filament excess, deep stack, traced ridge boxes (MJy/sr)",
+   "section": "3.1",
+   "status": "first version, still printed",
+   "uncertainty": 0.04586285861
+  },
+  {
+   "match": "NO",
+   "note": "",
+   "paper": "1.94",
+   "pipeline": 0.8354892135,
+   "pipeline_text": "0.835",
+   "quantity": "F184 filament excess, 60 s visit, traced ridge boxes (MJy/sr)",
+   "section": "3.1",
+   "status": "first version, still printed",
+   "uncertainty": 0.06757361879
+  },
+  {
+   "match": "within uncertainty",
+   "note": "per-box chi2 0.20; this is the actual test (does the feature repeat)",
+   "paper": "1.01",
+   "pipeline": 0.955532822,
+   "pipeline_text": "0.956",
+   "quantity": "F184 60 s visit / deep stack (ratio of medians)",
+   "section": "3.1",
+   "status": "first version, still printed",
+   "uncertainty": 0.09211202716334556
+  },
+  {
+   "match": "within uncertainty",
+   "note": "uncertainty column = tolerance of the recovered recipe; which six points the paper used was not recorded; points 3-8 is the run of six that comes closest (other runs: 0-5: 1.84, 1-6: 1.84, 3-8: 2.25, 4-9: 2.53)",
+   "paper": "1.93",
+   "pipeline": 1.939294815,
+   "pipeline_text": "1.939",
+   "quantity": "F184 deep, first-version recipe, ridge points 3-8 of ten (MJy/sr)",
+   "section": "3.1",
+   "status": "first version, still printed",
+   "uncertainty": 0.02
+  },
+  {
+   "match": "within uncertainty",
+   "note": "",
+   "paper": "1.94",
+   "pipeline": 1.94988656,
+   "pipeline_text": "1.950",
+   "quantity": "F184 60 s, first-version recipe, ridge points 3-8 of ten (MJy/sr)",
+   "section": "3.1",
+   "status": "first version, still printed",
+   "uncertainty": 0.02
+  },
+  {
+   "match": "yes",
+   "note": "start-to-start 102 s and 105 s; start of short to end of deep 264 s and 270 s; detectors short wfi10/wfi11, deep wfi11/wfi12/wfi14/wfi15",
+   "paper": "2 to 5",
+   "pipeline": [
+    1.6994,
+    4.493283333333333
+   ],
+   "pipeline_text": "1.7 to 4.5",
+   "quantity": "Start of 60 s visit to start of deep stack (minutes)",
+   "section": "3.1",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "-0.02",
+   "pipeline": -0.02149277925,
+   "pipeline_text": "-0.021",
+   "quantity": "F062 excess at the single Table 1 position (MJy/sr)",
+   "section": "3.2 Table 1",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "-1.9",
+   "pipeline": -1.851986267,
+   "pipeline_text": "-1.85",
+   "quantity": "F062 excess / background scatter",
+   "section": "3.2 Table 1",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "0.08",
+   "pipeline": 0.08297014236,
+   "pipeline_text": "0.083",
+   "quantity": "F106 excess at the single Table 1 position (MJy/sr)",
+   "section": "3.2 Table 1",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "2.9",
+   "pipeline": 2.916896667,
+   "pipeline_text": "2.92",
+   "quantity": "F106 excess / background scatter",
+   "section": "3.2 Table 1",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "0.23",
+   "pipeline": 0.225466013,
+   "pipeline_text": "0.225",
+   "quantity": "F129 excess at the single Table 1 position (MJy/sr)",
+   "section": "3.2 Table 1",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "4.8",
+   "pipeline": 4.753494802,
+   "pipeline_text": "4.75",
+   "quantity": "F129 excess / background scatter",
+   "section": "3.2 Table 1",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "0.81",
+   "pipeline": 0.809633255,
+   "pipeline_text": "0.810",
+   "quantity": "F158 excess at the single Table 1 position (MJy/sr)",
+   "section": "3.2 Table 1",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "9.8",
+   "pipeline": 9.773643849,
+   "pipeline_text": "9.77",
+   "quantity": "F158 excess / background scatter",
+   "section": "3.2 Table 1",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "NO",
+   "note": "",
+   "paper": "2.98",
+   "pipeline": 2.97497201,
+   "pipeline_text": "2.975",
+   "quantity": "F184 excess at the single Table 1 position (MJy/sr)",
+   "section": "3.2 Table 1",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "11.8",
+   "pipeline": 11.83317802,
+   "pipeline_text": "11.83",
+   "quantity": "F184 excess / background scatter",
+   "section": "3.2 Table 1",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "7.58",
+   "pipeline": 7.580021858,
+   "pipeline_text": "7.580",
+   "quantity": "F213 excess at the single Table 1 position (MJy/sr)",
+   "section": "3.2 Table 1",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "13.1",
+   "pipeline": 13.11755104,
+   "pipeline_text": "13.12",
+   "quantity": "F213 excess / background scatter",
+   "section": "3.2 Table 1",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "n/a",
+   "note": "S/N of the median -0.2; 0 of 8 boxes above 3 sigma; other backgrounds ew20: -0.005; perp14: -0.000",
+   "paper": "not in paper",
+   "pipeline": -0.00330927968,
+   "pipeline_text": "-0.003",
+   "quantity": "F062 median excess over traced ridge boxes, local background (MJy/sr)",
+   "section": "3.2 (pipeline equivalent)",
+   "status": "current",
+   "uncertainty": 0.01743187588
+  },
+  {
+   "match": "n/a",
+   "note": "S/N of the median 0.9; 0 of 8 boxes above 3 sigma; other backgrounds ew20: 0.029; perp14: 0.021",
+   "paper": "not in paper",
+   "pipeline": 0.01804733276,
+   "pipeline_text": "0.018",
+   "quantity": "F106 median excess over traced ridge boxes, local background (MJy/sr)",
+   "section": "3.2 (pipeline equivalent)",
+   "status": "current",
+   "uncertainty": 0.01981825181
+  },
+  {
+   "match": "n/a",
+   "note": "S/N of the median 2.4; 0 of 8 boxes above 3 sigma; other backgrounds ew20: 0.057; perp14: 0.058",
+   "paper": "not in paper",
+   "pipeline": 0.05060014129,
+   "pipeline_text": "0.051",
+   "quantity": "F129 median excess over traced ridge boxes, local background (MJy/sr)",
+   "section": "3.2 (pipeline equivalent)",
+   "status": "current",
+   "uncertainty": 0.02127773649
+  },
+  {
+   "match": "n/a",
+   "note": "S/N of the median 9.4; 6 of 8 boxes above 3 sigma; other backgrounds ew20: 0.226; perp14: 0.229",
+   "paper": "not in paper",
+   "pipeline": 0.2152265608,
+   "pipeline_text": "0.215",
+   "quantity": "F158 median excess over traced ridge boxes, local background (MJy/sr)",
+   "section": "3.2 (pipeline equivalent)",
+   "status": "current",
+   "uncertainty": 0.02284157347
+  },
+  {
+   "match": "n/a",
+   "note": "S/N of the median 19.1; 8 of 8 boxes above 3 sigma; other backgrounds ew20: 0.984; perp14: 0.921",
+   "paper": "not in paper",
+   "pipeline": 0.8743699789,
+   "pipeline_text": "0.874",
+   "quantity": "F184 median excess over traced ridge boxes, local background (MJy/sr)",
+   "section": "3.2 (pipeline equivalent)",
+   "status": "current",
+   "uncertainty": 0.04586285861
+  },
+  {
+   "match": "n/a",
+   "note": "S/N of the median 29.1; 8 of 8 boxes above 3 sigma; other backgrounds ew20: 1.953; perp14: 1.934",
+   "paper": "not in paper",
+   "pipeline": 1.848626792,
+   "pipeline_text": "1.849",
+   "quantity": "F213 median excess over traced ridge boxes, local background (MJy/sr)",
+   "section": "3.2 (pipeline equivalent)",
+   "status": "current",
+   "uncertainty": 0.06344416483
+  },
+  {
+   "match": "NO",
+   "note": "recovered recipe reproduces the cached per-point values to about 0.01 MJy/sr, not exactly",
+   "paper": "3.5",
+   "pipeline": 3.427950867,
+   "pipeline_text": "3.43",
+   "quantity": "Filament F158/F129, median of ten first-version points",
+   "section": "3.3 Table 2",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "3.5",
+   "pipeline": 3.454482808,
+   "pipeline_text": "3.45",
+   "quantity": "'Base star' F158/F129 (this is star B)",
+   "section": "3.3 Table 2",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "1.9",
+   "pipeline": 1.927555816,
+   "pipeline_text": "1.93",
+   "quantity": "Fan nebula F158/F129",
+   "section": "3.3 Table 2",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "2.8",
+   "pipeline": 2.780730572,
+   "pipeline_text": "2.78",
+   "quantity": "Second nebula F158/F129",
+   "section": "3.3 Table 2",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "NO",
+   "note": "recovered recipe reproduces the cached per-point values to about 0.01 MJy/sr, not exactly",
+   "paper": "3.7",
+   "pipeline": 3.828807339,
+   "pipeline_text": "3.83",
+   "quantity": "Filament F184/F158, median of ten first-version points",
+   "section": "3.3 Table 2",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "1.7",
+   "pipeline": 1.653161117,
+   "pipeline_text": "1.65",
+   "quantity": "'Base star' F184/F158 (this is star B)",
+   "section": "3.3 Table 2",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "2.2",
+   "pipeline": 2.245464446,
+   "pipeline_text": "2.25",
+   "quantity": "Fan nebula F184/F158",
+   "section": "3.3 Table 2",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "1.8",
+   "pipeline": 1.802472529,
+   "pipeline_text": "1.80",
+   "quantity": "Second nebula F184/F158",
+   "section": "3.3 Table 2",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "NO",
+   "note": "recovered recipe reproduces the cached per-point values to about 0.01 MJy/sr, not exactly",
+   "paper": "8.1",
+   "pipeline": 8.271915672,
+   "pipeline_text": "8.27",
+   "quantity": "Filament F213/F158, median of ten first-version points",
+   "section": "3.3 Table 2",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "2.4",
+   "pipeline": 2.378653542,
+   "pipeline_text": "2.38",
+   "quantity": "'Base star' F213/F158 (this is star B)",
+   "section": "3.3 Table 2",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "3.2",
+   "pipeline": 3.15306923,
+   "pipeline_text": "3.15",
+   "quantity": "Fan nebula F213/F158",
+   "section": "3.3 Table 2",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "2.9",
+   "pipeline": 2.865365053,
+   "pipeline_text": "2.87",
+   "quantity": "Second nebula F213/F158",
+   "section": "3.3 Table 2",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "partly",
+   "note": "first nine points: 7.7 to 19.4",
+   "paper": "7.4 to 19",
+   "pipeline": [
+    5.056341111,
+    19.3998946
+   ],
+   "pipeline_text": "5.1 to 19.4",
+   "quantity": "F213/F158 range over the ten points",
+   "section": "3.3",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "NO",
+   "note": "the paper's 4.4 is the six-point value of Section 3.1",
+   "paper": "4.4",
+   "pipeline": 5.408688068,
+   "pipeline_text": "5.41",
+   "quantity": "Median F213 excess along the ridge, ten points (MJy/sr)",
+   "section": "3.3",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "6",
+   "pipeline": 5.94,
+   "pipeline_text": "5.94",
+   "quantity": "North-south span of the first version's measured boxes (arcsec)",
+   "section": "R6",
+   "status": "current",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "1.5",
+   "pipeline": 1.513712418,
+   "pipeline_text": "1.51",
+   "quantity": "Extra extinction needed, star B colours 2.4 -> 8.1 (mag)",
+   "section": "3.3",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "14",
+   "pipeline": 13.99456011,
+   "pipeline_text": "13.99",
+   "quantity": "F158/F129 that screen would give",
+   "section": "3.3",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "0.36",
+   "pipeline": 0.3594366162,
+   "pipeline_text": "0.359",
+   "quantity": "1.25 um, VVV (VIRAC2 mean) (mJy)",
+   "section": "4.3 Table 3",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "2.8",
+   "pipeline": 2.774394622,
+   "pipeline_text": "2.77",
+   "quantity": "2.15 um, VVV (VIRAC2 mean) (mJy)",
+   "section": "4.3 Table 3",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "6.1",
+   "pipeline": 6.136,
+   "pipeline_text": "6.14",
+   "quantity": "3.6 um, GLIMPSE II (mJy)",
+   "section": "4.3 Table 3",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "14.8",
+   "pipeline": 14.83,
+   "pipeline_text": "14.83",
+   "quantity": "4.5 um, GLIMPSE II (mJy)",
+   "section": "4.3 Table 3",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "NO",
+   "note": "",
+   "paper": "13.5",
+   "pipeline": 13.440000000000001,
+   "pipeline_text": "13.44",
+   "quantity": "5.8 um, GLIMPSE II (mJy)",
+   "section": "4.3 Table 3",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "0.16",
+   "pipeline": 0.156423829,
+   "pipeline_text": "0.156",
+   "quantity": "12 um, AllWISE (Jy)",
+   "section": "4.3 Table 3",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "2.7",
+   "pipeline": 2.7069,
+   "pipeline_text": "2.71",
+   "quantity": "21 um, MSX (Jy)",
+   "section": "4.3 Table 3",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "NO",
+   "note": "Hi-GAL table lists the same WISE source at 2.40 Jy; the value here uses W4 = 1.469 mag and an 8.363 Jy zero point",
+   "paper": "2.4",
+   "pipeline": 2.161534127,
+   "pipeline_text": "2.16",
+   "quantity": "22 um, AllWISE (Jy)",
+   "section": "4.3 Table 3",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "3.0",
+   "pipeline": 2.973,
+   "pipeline_text": "2.97",
+   "quantity": "24 um, MIPSGAL (via Hi-GAL clump table) (Jy)",
+   "section": "4.3 Table 3",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "16",
+   "pipeline": 15.956,
+   "pipeline_text": "15.96",
+   "quantity": "70 um, Hi-GAL (Jy)",
+   "section": "4.3 Table 3",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "89",
+   "pipeline": 88.695,
+   "pipeline_text": "88.69",
+   "quantity": "160 um, Hi-GAL (Jy)",
+   "section": "4.3 Table 3",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "89",
+   "pipeline": 88.655,
+   "pipeline_text": "88.66",
+   "quantity": "250 um, Hi-GAL (Jy)",
+   "section": "4.3 Table 3",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "2600",
+   "pipeline": 2600.391134,
+   "pipeline_text": "2600",
+   "quantity": "Flux rise from 3.6 to 70 um (factor)",
+   "section": "4.3",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "17.6",
+   "pipeline": 17.6,
+   "pipeline_text": "17.60",
+   "quantity": "Hi-GAL dust temperature (K)",
+   "section": "4.3",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "37",
+   "pipeline": 37.22,
+   "pipeline_text": "37.22",
+   "quantity": "Hi-GAL bolometric temperature (K)",
+   "section": "4.3",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "2.18",
+   "pipeline": 2.181,
+   "pipeline_text": "2.181",
+   "quantity": "SPICY 62599 spectral index",
+   "section": "4.2",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "0.59",
+   "pipeline": 0.588,
+   "pipeline_text": "0.588",
+   "quantity": "SPICY 62589 spectral index",
+   "section": "4.2",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "5",
+   "pipeline": 5,
+   "pipeline_text": "5",
+   "quantity": "SPICY candidates in the cached 45 arcsec query",
+   "section": "4.1",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "321",
+   "pipeline": 321,
+   "pipeline_text": "321",
+   "quantity": "Ks measurements of star A",
+   "section": "4.4",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "NO",
+   "note": "night = integer part of MJD; the paper's night definition was not recorded",
+   "paper": "96",
+   "pipeline": 94,
+   "pipeline_text": "94",
+   "quantity": "Nights",
+   "section": "4.4",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "8.0",
+   "pipeline": 8.048879243,
+   "pipeline_text": "8.05",
+   "quantity": "Time span (yr)",
+   "section": "4.4",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "13.17 to 13.75",
+   "pipeline": [
+    13.165019,
+    13.752914
+   ],
+   "pipeline_text": "13.17 to 13.75",
+   "quantity": "Ks 5th-95th percentile range (mag)",
+   "section": "4.4",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "NO",
+   "note": "41 VIRAC2 stars within +-1.0 mag of star A; the paper's brightness window was not recorded",
+   "paper": "92",
+   "pipeline": 97.56097561,
+   "pipeline_text": "98",
+   "quantity": "Share of similar-brightness stars within 30 arcsec with a narrower Ks range (%)",
+   "section": "4.4",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "uncertainty column = peak width set by the 8 yr span",
+   "paper": "201",
+   "pipeline": 200.5527263,
+   "pipeline_text": "200.6",
+   "quantity": "Strongest periodogram peak, all points (d)",
+   "section": "4.4",
+   "status": "first version, still printed",
+   "uncertainty": 13.742523190060492
+  },
+  {
+   "match": "NO",
+   "note": "",
+   "paper": "0.61",
+   "pipeline": 0.5412196306,
+   "pipeline_text": "0.541",
+   "quantity": "Its Lomb-Scargle power, all points",
+   "section": "4.4",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "within uncertainty",
+   "note": "",
+   "paper": "446",
+   "pipeline": 453.6334535,
+   "pipeline_text": "453.6",
+   "quantity": "Second peak, all points (d)",
+   "section": "4.4",
+   "status": "first version, still printed",
+   "uncertainty": 67.66188319284356
+  },
+  {
+   "match": "within uncertainty",
+   "note": "power 0.55; sinusoid rms 0.114 mag",
+   "paper": "201",
+   "pipeline": 201.8936292,
+   "pipeline_text": "201.9",
+   "quantity": "Strongest peak, nightly medians (d)",
+   "section": "4.4",
+   "status": "current",
+   "uncertainty": 13.742523190060492
+  },
+  {
+   "match": "within uncertainty",
+   "note": "power 0.48 (89% of the strongest); sinusoid rms 0.122 mag: the data do not choose between them",
+   "paper": "446",
+   "pipeline": 448.5792622,
+   "pipeline_text": "448.6",
+   "quantity": "Second peak, nightly medians (d)",
+   "section": "4.4",
+   "status": "current",
+   "uncertainty": 67.66188319284356
+  },
+  {
+   "match": "n/a",
+   "note": "0 of 2000 shuffles reach the observed power (white-noise null). Shuffling whole observing seasons instead: 0.19 - a peak this high is not unusual if the variation is slow and irregular.",
+   "paper": "not given",
+   "pipeline": "< 0.0015",
+   "pipeline_text": "< 0.0015",
+   "quantity": "False-alarm probability, nightly magnitudes shuffled",
+   "section": "4.4",
+   "status": "current",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "paper: 'one-year alias'",
+   "paper": "365",
+   "pipeline": 364.6217432,
+   "pipeline_text": "365",
+   "quantity": "Strongest peak of the spectral window (d)",
+   "section": "4.4",
+   "status": "current",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "0.8",
+   "pipeline": 0.8067156,
+   "pipeline_text": "0.81",
+   "quantity": "SPICY 62589 Ks 5th-95th percentile range (mag)",
+   "section": "4.4",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "1.36",
+   "pipeline": 1.356498,
+   "pipeline_text": "1.356",
+   "quantity": "Star A H - Ks (mag)",
+   "section": "4.4",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "M_K = -7, (H-Ks)_0 = 0.20, A ~ lambda^-2.1 (assumptions not stated in the paper)",
+   "paper": "60",
+   "pipeline": 60.16637213,
+   "pipeline_text": "60",
+   "quantity": "Distance if a 200 d Mira (kpc)",
+   "section": "4.4",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "NO",
+   "note": "other definitions (sources in area): corner connected: 3 in 1.15; edge connected cellmean: 0 in 0.87; corner connected cellmean: 0 in 1.07",
+   "paper": "1.22",
+   "pipeline": 1.075555556,
+   "pipeline_text": "1.076",
+   "quantity": "Silhouette area (arcmin2)",
+   "section": "4.5",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "NO",
+   "note": "individual rows in repro/out/06_gaia_on_cloud_rows.csv",
+   "paper": "5",
+   "pipeline": 3,
+   "pipeline_text": "3",
+   "quantity": "Gaia sources on the silhouette",
+   "section": "4.5",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "NO",
+   "note": "",
+   "paper": "4.1",
+   "pipeline": 2.789256198,
+   "pipeline_text": "2.79",
+   "quantity": "On-cloud density (per arcmin2)",
+   "section": "4.5",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "NO",
+   "note": "387 sources in 18.48 arcmin2 (paper file: 378 in 18.49)",
+   "paper": "20.4",
+   "pipeline": 20.94653705,
+   "pipeline_text": "20.95",
+   "quantity": "Off-cloud density (per arcmin2)",
+   "section": "4.5",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "NO",
+   "note": "",
+   "paper": "80",
+   "pipeline": 86.68392684,
+   "pipeline_text": "87",
+   "quantity": "Deficit on the cloud (%)",
+   "section": "4.5",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "NO",
+   "note": "",
+   "paper": "4",
+   "pipeline": 3,
+   "pipeline_text": "3",
+   "quantity": "On-cloud stars with good parallax",
+   "section": "4.5",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "NO",
+   "note": "the 0.67 kpc star is not on the pipeline's silhouette",
+   "paper": "0.67, 0.72, 1.38, 1.97",
+   "pipeline": "0.72, 1.38, 1.97",
+   "pipeline_text": "0.72, 1.38, 1.97",
+   "quantity": "Their distances (kpc)",
+   "section": "4.5",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "error 0.09 mas (paper 0.09)",
+   "paper": "0.72",
+   "pipeline": 0.7234904261,
+   "pipeline_text": "0.723",
+   "quantity": "Parallax of the 1.38 kpc star (mas)",
+   "section": "4.5",
+   "status": "first version, still printed",
+   "uncertainty": 0.08725204
+  },
+  {
+   "match": "within uncertainty",
+   "note": "68% counting interval 1.00-2.12 (paper 1.2 to 2.0)",
+   "paper": "1.5",
+   "pipeline": 1.362313055,
+   "pipeline_text": "1.36",
+   "quantity": "Count-matching distance (kpc)",
+   "section": "4.5",
+   "status": "first version, still printed",
+   "uncertainty": 0.5612652829500001
+  },
+  {
+   "match": "NO",
+   "note": "",
+   "paper": "10",
+   "pipeline": 9.139738488,
+   "pipeline_text": "9.1",
+   "quantity": "Good-parallax stars expected on the silhouette if the cloud hid none",
+   "section": "4.5",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "NO",
+   "note": "paper's own numbers (4 seen, 10 expected) give 2.9%",
+   "paper": "3",
+   "pipeline": 1.9226076120000002,
+   "pipeline_text": "1.9",
+   "quantity": "Poisson probability of seeing this few or fewer (%)",
+   "section": "4.5",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "error 1.4 (paper 1.4)",
+   "paper": "3.6",
+   "pipeline": 3.594195293,
+   "pipeline_text": "3.59",
+   "quantity": "VIRAC2 parallax of star A (mas)",
+   "section": "4.5",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "error 2.5 (paper 2.5)",
+   "paper": "5.4",
+   "pipeline": 5.372808497,
+   "pipeline_text": "5.37",
+   "quantity": "VIRAC2 parallax of SPICY 62589 (mas)",
+   "section": "4.5",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "4.8",
+   "pipeline": 4.8,
+   "pipeline_text": "4.80",
+   "quantity": "Hi-GAL velocity (km/s)",
+   "section": "4.5",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "10.1",
+   "pipeline": 10.09,
+   "pipeline_text": "10.09",
+   "quantity": "Hi-GAL kinematic distance (kpc)",
+   "section": "4.5",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "paper rounds 216 to 'about 220'",
+   "paper": "220",
+   "pipeline": 215.9297738,
+   "pipeline_text": "216",
+   "quantity": "Clump luminosity at 1.5 kpc (Lsun)",
+   "section": "4.5",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "60",
+   "pipeline": 60.77389717,
+   "pipeline_text": "61",
+   "quantity": "Clump mass at 1.5 kpc (Msun)",
+   "section": "4.5",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "0.07",
+   "pipeline": 0.07272205225,
+   "pipeline_text": "0.073",
+   "quantity": "10 arcsec at 1.5 kpc (pc)",
+   "section": "5.0 / 5.3",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "700",
+   "pipeline": 711.0705695,
+   "pipeline_text": "711",
+   "quantity": "Crossing time at 100 km/s (yr)",
+   "section": "5.0 / 5.3",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "14",
+   "pipeline": 14.06330315,
+   "pipeline_text": "14.1",
+   "quantity": "Proper motion at 100 km/s (mas/yr)",
+   "section": "5.0 / 5.3",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "NO",
+   "note": "rounds to 12",
+   "paper": "11",
+   "pipeline": 11.55096655,
+   "pipeline_text": "11.6",
+   "quantity": "Distance travelled in 200 d (au)",
+   "section": "5.0 / 5.3",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "yes",
+   "note": "",
+   "paper": "8",
+   "pipeline": 7.700644365,
+   "pipeline_text": "7.7",
+   "quantity": "Same in mas",
+   "section": "5.0 / 5.3",
+   "status": "first version, still printed",
+   "uncertainty": null
+  },
+  {
+   "match": "n/a",
+   "note": "masked +-5 px. Its line passes 52 px from the bright star near (495,375), so it does not point back to that star inside this cutout; origin not established here.",
+   "paper": "not in paper",
+   "pipeline": "-0.330 (z = 12.1)",
+   "pipeline_text": "-0.330 (z = 12.1)",
+   "quantity": "Straight streak in F158: slope dy/dx and significance",
+   "section": "new",
+   "status": "current",
+   "uncertainty": null
+  }
+ ]
+}

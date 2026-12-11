@@ -1,0 +1,13 @@
+# Versions are the ones in the environment that produced paper1_numbers.json on 2026-12-09 (Python 3.12.14, macOS arm64).
+# Needed by the pipeline (repro/) and tools/make_infographic.py:
+numpy==2.5.5
+scipy==1.18.1
+pandas==2.3.3
+astropy==8.0.3
+asdf==6.0.0
+lz4==4.4.5          # asdf block compression used by the Roman coadds (only when rebuilding cutouts from raw data)
+matplotlib==3.11.2
+pillow==13.0.0
+pyerfa==2.0.1.5
+# Needed only by tools/check_new_data.py (queries MAST over the network):
+astroquery==0.4.12

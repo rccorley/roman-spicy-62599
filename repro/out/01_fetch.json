@@ -1,0 +1,249 @@
+{
+ "cutouts_already_made": true,
+ "differs_from_expected": [],
+ "items": [
+  {
+   "filter": "f062",
+   "kind": "mast",
+   "path": "data/raw/mast/r01054_p_v03003001001018_267m27x35y50_f062_coadd.asdf",
+   "present": false,
+   "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:ROMAN/product/r01054_p_v03003001001018_267m27x35y50_f062_coadd.asdf",
+   "used_by": "02",
+   "visit": "deep"
+  },
+  {
+   "filter": "f106",
+   "kind": "mast",
+   "path": "data/raw/mast/r01054_p_v04005001001018_267m27x35y50_f106_coadd.asdf",
+   "present": false,
+   "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:ROMAN/product/r01054_p_v04005001001018_267m27x35y50_f106_coadd.asdf",
+   "used_by": "02",
+   "visit": "deep"
+  },
+  {
+   "filter": "f129",
+   "kind": "mast",
+   "path": "data/raw/mast/r01054_p_v04006001001018_267m27x35y50_f129_coadd.asdf",
+   "present": false,
+   "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:ROMAN/product/r01054_p_v04006001001018_267m27x35y50_f129_coadd.asdf",
+   "used_by": "02",
+   "visit": "deep"
+  },
+  {
+   "filter": "f158",
+   "kind": "mast",
+   "path": "data/raw/mast/r01054_p_v04007001001018_267m27x35y50_f158_coadd.asdf",
+   "present": false,
+   "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:ROMAN/product/r01054_p_v04007001001018_267m27x35y50_f158_coadd.asdf",
+   "used_by": "02",
+   "visit": "deep"
+  },
+  {
+   "filter": "f184",
+   "kind": "mast",
+   "path": "data/raw/mast/r01054_p_v03008001001018_267m27x35y50_f184_coadd.asdf",
+   "present": false,
+   "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:ROMAN/product/r01054_p_v03008001001018_267m27x35y50_f184_coadd.asdf",
+   "used_by": "02",
+   "visit": "deep"
+  },
+  {
+   "filter": "f213",
+   "kind": "mast",
+   "path": "data/raw/mast/r01054_p_v03009001001018_267m27x35y50_f213_coadd.asdf",
+   "present": false,
+   "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:ROMAN/product/r01054_p_v03009001001018_267m27x35y50_f213_coadd.asdf",
+   "used_by": "02",
+   "visit": "deep"
+  },
+  {
+   "filter": "f184",
+   "kind": "mast",
+   "path": "data/raw/mast/r01054_p_v03008001001017_267m27x35y50_f184_coadd.asdf",
+   "present": false,
+   "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:ROMAN/product/r01054_p_v03008001001017_267m27x35y50_f184_coadd.asdf",
+   "used_by": "02",
+   "visit": "short"
+  },
+  {
+   "filter": "f213",
+   "kind": "mast",
+   "path": "data/raw/mast/r01054_p_v03009001001017_267m27x35y50_f213_coadd.asdf",
+   "present": false,
+   "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:ROMAN/product/r01054_p_v03009001001017_267m27x35y50_f213_coadd.asdf",
+   "used_by": "02",
+   "visit": "short"
+  },
+  {
+   "kind": "catalogue",
+   "matches_expected": true,
+   "note": "6 arcmin cone; centre recovered from the cached rows (smallest enclosing circle: 266.50689, -28.59898, r = 5.997 arcmin)",
+   "path": "data/raw/archive/gaia_6arcmin.csv",
+   "present": true,
+   "query": "SELECT source_id, ra, dec, parallax, parallax_error, phot_g_mean_mag, bp_rp, ruwe, pmra, pmdec FROM gaiadr3.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 266.5069, -28.5990, 0.1))",
+   "reconstructed": true,
+   "service": "ESA Gaia archive TAP (gea.esac.esa.int/tap-server/tap)",
+   "sha256": "73d299175f348391c90738d38f595942e3f05b3b424f012114e5a01e40042ff9",
+   "size": 345889,
+   "used_by": "06"
+  },
+  {
+   "kind": "catalogue",
+   "matches_expected": true,
+   "note": "60 arcsec box centred on 266.5060, -28.5995 (470 rows)",
+   "path": "data/raw/lit/virac2_darkcloud_sources.csv",
+   "present": true,
+   "query": "SELECT * FROM safcat.VVVX_VIRAC_V2_SOURCES WHERE ra BETWEEN 266.49642 AND 266.51556 AND de BETWEEN -28.60790 AND -28.59116",
+   "reconstructed": true,
+   "service": "ESO catalogue TAP (archive.eso.org/tap_cat)",
+   "sha256": "70e6822bd09c76902d6cefec59dff0dbea4a6a382bff5e3f207dcec29bd0319e",
+   "size": 376051,
+   "used_by": "03, 05, 06b"
+  },
+  {
+   "kind": "catalogue",
+   "matches_expected": true,
+   "note": "the light-curve table name was not recorded by the original session",
+   "path": "data/raw/lit/virac2_darkcloud_lc.csv",
+   "present": true,
+   "query": "VIRAC2 light-curve table, rows with sourceid IN (13497304013962, 13497304004569); columns sourceid, mjdobs, filter, mag, emag, phot_flag, seeing, chi, ambiguous_match",
+   "reconstructed": true,
+   "service": "ESO catalogue TAP (archive.eso.org/tap_cat)",
+   "sha256": "6041349a79bf0e540ec60c8361697fdfdc04434daaad65698e1aeb53c03637c7",
+   "size": 57782,
+   "used_by": "05"
+  },
+  {
+   "kind": "catalogue",
+   "matches_expected": true,
+   "note": "5 rows",
+   "path": "data/raw/lit/spicy_darkcloud.csv",
+   "present": true,
+   "query": "cone, 45 arcsec around 266.5069, -28.5983",
+   "reconstructed": true,
+   "service": "IRSA TAP, table spicy",
+   "sha256": "ab52fdd754050d74397e1f4efa57e540dde47b00ad6c882cb48b1173e27d4187",
+   "size": 2213,
+   "used_by": "06b"
+  },
+  {
+   "kind": "catalogue",
+   "matches_expected": true,
+   "note": "",
+   "path": "data/raw/archive/irsa_glimpse2_v2arc.csv",
+   "present": true,
+   "query": "cone, 3 arcsec around 266.506905, -28.598272",
+   "reconstructed": true,
+   "service": "IRSA TAP, table glimpse2_v2arc",
+   "sha256": "33f19f55ebd6b7f9914837c0b4512eeb554f5c3d5ac6d663a8e67b694fcd9280",
+   "size": 1100,
+   "used_by": "06b"
+  },
+  {
+   "kind": "catalogue",
+   "matches_expected": true,
+   "note": "",
+   "path": "data/raw/archive/irsa_allwise_p3as_psd.csv",
+   "present": true,
+   "query": "cone, 3 arcsec around 266.506905, -28.598272",
+   "reconstructed": true,
+   "service": "IRSA TAP, table allwise_p3as_psd",
+   "sha256": "5c9f1b5da1fd8f811c43fdf9dd073ac116342a9f010929733e9cd1246a68fc8a",
+   "size": 3808,
+   "used_by": "06b"
+  },
+  {
+   "kind": "catalogue",
+   "matches_expected": true,
+   "note": "radius not recorded",
+   "path": "data/raw/archive/irsa_msxc6.csv",
+   "present": true,
+   "query": "cone around 266.506905, -28.598272",
+   "reconstructed": true,
+   "service": "IRSA TAP, table msxc6",
+   "sha256": "327cf9424ed283b158e6d0f3b36517f61d39f1040aa7bcdbb3a82bfd1d1f21a0",
+   "size": 719,
+   "used_by": "06b"
+  },
+  {
+   "kind": "catalogue",
+   "matches_expected": true,
+   "note": "radius not recorded",
+   "path": "data/raw/archive/irsa_higal360clump.csv",
+   "present": true,
+   "query": "cone around 266.506905, -28.598272",
+   "reconstructed": true,
+   "service": "IRSA TAP, table higal360clump",
+   "sha256": "27a0d9379a58a8bbdfd94cce4d42d89d8dd962c184803e814df6208ef87d4622",
+   "size": 1269,
+   "used_by": "06b"
+  },
+  {
+   "kind": "catalogue",
+   "matches_expected": true,
+   "note": "",
+   "path": "data/raw/archive/irsa_fp_psc.csv",
+   "present": true,
+   "query": "cone, 3 arcsec around 266.506905, -28.598272",
+   "reconstructed": true,
+   "service": "IRSA TAP, table fp_psc (2MASS)",
+   "sha256": "cae9e7991b69d49b0386de2055991f29f6f40ed379ea26930124425d9e8872e0",
+   "size": 830,
+   "used_by": "06b"
+  },
+  {
+   "kind": "optional",
+   "matches_expected": true,
+   "note": "ten hand-placed ridge points of the first version",
+   "path": "data/derived/darkcloud_filament_colours.json",
+   "present": true,
+   "sha256": "e621570fdffe8b0a5182aca90ff23e17f517eac1b5400ee860431c6b95701c56",
+   "size": 2421,
+   "used_by": "03b, 04"
+  },
+  {
+   "kind": "optional",
+   "note": "cutouts made by the first analysis (not in this repository; identical to sci_* in repro/out/cutouts.npz)",
+   "path": "data/derived/darkcloud_cutouts.npz",
+   "present": false,
+   "used_by": "02 (regression check only)"
+  }
+ ],
+ "missing_catalogues": [],
+ "policy": "MAST downloads: one request per file, cached, >= 2.5 s apart (src/mast_get.py). Catalogue services are not contacted by this pipeline.",
+ "would_download": [
+  {
+   "file": "r01054_p_v03003001001018_267m27x35y50_f062_coadd.asdf",
+   "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:ROMAN/product/r01054_p_v03003001001018_267m27x35y50_f062_coadd.asdf"
+  },
+  {
+   "file": "r01054_p_v04005001001018_267m27x35y50_f106_coadd.asdf",
+   "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:ROMAN/product/r01054_p_v04005001001018_267m27x35y50_f106_coadd.asdf"
+  },
+  {
+   "file": "r01054_p_v04006001001018_267m27x35y50_f129_coadd.asdf",
+   "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:ROMAN/product/r01054_p_v04006001001018_267m27x35y50_f129_coadd.asdf"
+  },
+  {
+   "file": "r01054_p_v04007001001018_267m27x35y50_f158_coadd.asdf",
+   "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:ROMAN/product/r01054_p_v04007001001018_267m27x35y50_f158_coadd.asdf"
+  },
+  {
+   "file": "r01054_p_v03008001001018_267m27x35y50_f184_coadd.asdf",
+   "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:ROMAN/product/r01054_p_v03008001001018_267m27x35y50_f184_coadd.asdf"
+  },
+  {
+   "file": "r01054_p_v03009001001018_267m27x35y50_f213_coadd.asdf",
+   "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:ROMAN/product/r01054_p_v03009001001018_267m27x35y50_f213_coadd.asdf"
+  },
+  {
+   "file": "r01054_p_v03008001001017_267m27x35y50_f184_coadd.asdf",
+   "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:ROMAN/product/r01054_p_v03008001001017_267m27x35y50_f184_coadd.asdf"
+  },
+  {
+   "file": "r01054_p_v03009001001017_267m27x35y50_f213_coadd.asdf",
+   "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:ROMAN/product/r01054_p_v03009001001017_267m27x35y50_f213_coadd.asdf"
+  }
+ ],
+ "would_download_total": 8
+}

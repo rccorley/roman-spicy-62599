@@ -1,0 +1,302 @@
+{
+ "A": {
+  "alias": {
+   "beat_period_of_the_two_d": 367.1283736,
+   "dof": 91,
+   "one_year_aliases_of_strongest": [
+    130.02288,
+    451.4158077
+   ],
+   "power_ratio_second_over_strongest": 0.8857595781,
+   "second": 448.5792622,
+   "second_is_alias_of_strongest": true,
+   "sinusoid_fit": [
+    {
+     "chi2": 4810.254192,
+     "period_d": 201.8936292,
+     "rms_mag": 0.1142757551,
+     "semi_amplitude_mag": 0.1756442176
+    },
+    {
+     "chi2": 5355.192509,
+     "period_d": 448.5792622,
+     "rms_mag": 0.1219407905,
+     "semi_amplitude_mag": 0.1653422441
+    }
+   ],
+   "strongest": 201.8936292
+  },
+  "catalogue": {
+   "h_mean": 14.808892,
+   "h_minus_ks": 1.356498,
+   "j_mean": 16.617165,
+   "ks_mean": 13.452394,
+   "ks_n_epochs": 315,
+   "ks_p0": 13.04552,
+   "ks_p100": 13.850701,
+   "ks_p5": 13.164325,
+   "ks_p95": 13.753353
+  },
+  "max": 13.850701,
+  "mean": 13.45091184,
+  "median": 13.433616,
+  "min": 13.04552,
+  "mjd_first": 55423.178,
+  "mjd_last": 58363.03115,
+  "n_ambiguous": 0,
+  "n_flagged": 6,
+  "n_nights": 94,
+  "n_points": 321,
+  "neighbours": {
+   "dmag": 1.0,
+   "median_neighbour_range": 0.1775375,
+   "n": 41,
+   "percent_of_neighbours_with_narrower_range": 97.56097561,
+   "radius_arcsec": 30.0,
+   "starA_range_p5_p95": 0.589028
+  },
+  "nightly": {
+   "fap_shuffle_points": {
+    "fap": 0.0,
+    "fap_upper_limit_if_zero": 0.0015,
+    "max_power_p99": 0.2075357758,
+    "n": 2000,
+    "n_ge_observed": 0
+   },
+   "fap_shuffle_seasons": {
+    "fap": 0.1885,
+    "max_power_p99": 0.704712162,
+    "n": 2000,
+    "n_ge_observed": 377,
+    "n_seasons": 9
+   },
+   "peaks": [
+    {
+     "period_d": 201.8936292,
+     "power": 0.5466626968
+    },
+    {
+     "period_d": 448.5792622,
+     "power": 0.4842117197
+    },
+    {
+     "period_d": 2038.165345,
+     "power": 0.3056928362
+    },
+    {
+     "period_d": 131.2509572,
+     "power": 0.2671752311
+    },
+    {
+     "period_d": 251.4987633,
+     "power": 0.221798149
+    },
+    {
+     "period_d": 106.7703698,
+     "power": 0.2126874274
+    }
+   ]
+  },
+  "nightly_max": 13.815045,
+  "nightly_min": 13.052921,
+  "nightly_p05": 13.17087028,
+  "nightly_p95": 13.7495082,
+  "p05": 13.165019,
+  "p95": 13.752914,
+  "range_p05_p95": 0.587895,
+  "raw": {
+   "peaks": [
+    {
+     "period_d": 200.5527263,
+     "power": 0.5412196306
+    },
+    {
+     "period_d": 453.6334535,
+     "power": 0.4288344603
+    },
+    {
+     "period_d": 131.2509572,
+     "power": 0.2967175321
+    },
+    {
+     "period_d": 2073.148255,
+     "power": 0.2345611929
+    },
+    {
+     "period_d": 106.864835,
+     "power": 0.1992177194
+    },
+    {
+     "period_d": 156.0005201,
+     "power": 0.1960791993
+    }
+   ]
+  },
+  "span_yr": 8.048879243,
+  "std": 0.1676922126,
+  "window": {
+   "peaks": [
+    {
+     "period_d": 364.6217432,
+     "power": 0.6836850106
+    },
+    {
+     "period_d": 2610.909618,
+     "power": 0.4425828366
+    },
+    {
+     "period_d": 181.2879635,
+     "power": 0.2491462981
+    },
+    {
+     "period_d": 117.1237423,
+     "power": 0.2066230448
+    }
+   ]
+  }
+ },
+ "config": {
+  "NFREQ": 6000,
+  "N_SHUFFLE": 2000,
+  "PMAX": 3000.0,
+  "PMIN": 20.0,
+  "night": "floor(MJD)"
+ },
+ "spicy62589": {
+  "alias": {
+   "beat_period_of_the_two_d": 1032.352435,
+   "dof": 91,
+   "one_year_aliases_of_strongest": [
+    126.0867153,
+    407.2742307
+   ],
+   "power_ratio_second_over_strongest": 0.8693720491,
+   "second": 236.7123071,
+   "second_is_alias_of_strongest": false,
+   "sinusoid_fit": [
+    {
+     "chi2": 2858.75347,
+     "period_d": 192.5595429,
+     "rms_mag": 0.1918524519,
+     "semi_amplitude_mag": 0.193309012
+    },
+    {
+     "chi2": 2916.834998,
+     "period_d": 236.7123071,
+     "rms_mag": 0.1976221583,
+     "semi_amplitude_mag": 0.163631723
+    }
+   ],
+   "strongest": 192.5595429
+  },
+  "max": 15.403219,
+  "mean": 14.77938248,
+  "median": 14.744394,
+  "min": 14.219861,
+  "mjd_first": 55423.178,
+  "mjd_last": 58363.03115,
+  "n_ambiguous": 0,
+  "n_flagged": 8,
+  "n_nights": 94,
+  "n_points": 319,
+  "nightly": {
+   "fap_shuffle_points": {
+    "fap": 0.0,
+    "fap_upper_limit_if_zero": 0.0015,
+    "max_power_p99": 0.2026689911,
+    "n": 2000,
+    "n_ge_observed": 0
+   },
+   "fap_shuffle_seasons": {
+    "fap": 0.81,
+    "max_power_p99": 0.6359934374,
+    "n": 2000,
+    "n_ge_observed": 1620,
+    "n_seasons": 9
+   },
+   "peaks": [
+    {
+     "period_d": 192.5595429,
+     "power": 0.3007198181
+    },
+    {
+     "period_d": 236.7123071,
+     "power": 0.2614374045
+    },
+    {
+     "period_d": 75.43128741,
+     "power": 0.2101988409
+    },
+    {
+     "period_d": 144.7809823,
+     "power": 0.1881801087
+    },
+    {
+     "period_d": 62.86766247,
+     "power": 0.171752963
+    },
+    {
+     "period_d": 837.2644801,
+     "power": 0.171708833
+    }
+   ]
+  },
+  "nightly_max": 15.215484,
+  "nightly_min": 14.229251,
+  "nightly_p05": 14.3967671,
+  "nightly_p95": 15.1160656,
+  "p05": 14.3786952,
+  "p95": 15.1854108,
+  "range_p05_p95": 0.8067156,
+  "raw": {
+   "peaks": [
+    {
+     "period_d": 238.1122489,
+     "power": 0.2766886667
+    },
+    {
+     "period_d": 193.1754755,
+     "power": 0.2416958477
+    },
+    {
+     "period_d": 825.8156289,
+     "power": 0.2403998824
+    },
+    {
+     "period_d": 75.47842425,
+     "power": 0.2398012199
+    },
+    {
+     "period_d": 648.4704356,
+     "power": 0.2308724994
+    },
+    {
+     "period_d": 62.99882383,
+     "power": 0.2254576101
+    }
+   ]
+  },
+  "span_yr": 8.048879243,
+  "std": 0.2497556638,
+  "window": {
+   "peaks": [
+    {
+     "period_d": 364.6217432,
+     "power": 0.6836849513
+    },
+    {
+     "period_d": 2610.909618,
+     "power": 0.4425824816
+    },
+    {
+     "period_d": 181.2879635,
+     "power": 0.2491301111
+    },
+    {
+     "period_d": 117.1237423,
+     "power": 0.2066284447
+    }
+   ]
+  }
+ }
+}

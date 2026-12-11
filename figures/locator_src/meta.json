@@ -1,0 +1,8 @@
+{
+ "W": 97501,
+ "H": 107819,
+ "arcsec_per_px": 0.10988,
+ "fx": 429.1520544634662,
+ "fy": 600.1594193277379,
+ "note": "W,H: pixel size of the released display image; fx,fy: position of the object in full.jpg; mid.jpg and close.jpg are 900 px crops at 1/32 and 1/1 scale. Crops centred on the A/B pair; the annotated star A is near (437,453) in close.jpg."
+}
